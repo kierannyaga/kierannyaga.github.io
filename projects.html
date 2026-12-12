@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Kieran Nyaga</title>
+<meta name="description" content="Engineering projects by Kieran Nyaga.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{if(localStorage.getItem("mode")==="light")document.documentElement.dataset.mode="light"}catch(e){}</script>
+</head>
+<body>
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i></i>KIERAN NYAGA</a>
+    <ul>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="projects.html" class="on">Projects</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="resume.pdf">Resume</a></li>
+    </ul>
+    <button class="menu-btn" aria-label="Menu">MENU</button>
+    <button class="mode-btn" type="button" aria-label="Switch to light mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg><span>Light</span></button>
+    <a class="cta" href="mailto:kierannyaga23@gmail.com">Contact</a>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <div class="label">Project deck</div>
+    <h1>Things I've designed, built and simulated.</h1>
+    <p>Rocket hardware, aerodynamics research, and production-floor engineering. Click a card for the full write-up.</p>
+  </div>
+</header>
+<div class="wrap">
+  <div class="deck">
+    <a class="dcard rv" href="projects/airbrakes.html">
+      <div class="img contain"><img src="images/airbrake-assembly.png" alt="Airbrake assembly CAD render"></div>
+      <span class="pill">Rocketry · Mechanical</span>
+      <div class="body"><h3>Airbrake System</h3><p>A lighter, stronger airbrake assembly and a Python linkage optimizer for UGA's IREC rocket.</p><span class="foot2">Read project →</span></div>
+    </a>
+    <a class="dcard rv" href="projects/cfd-church.html">
+      <div class="img"><img src="images/cfd-velocity-80-thumb.jpg" alt="Velocity contour around the rocket with airbrakes at 80 degrees"></div>
+      <span class="pill">Research · CFD</span>
+      <div class="body"><h3>CFD Analysis of Church</h3><p>A full-vehicle Ansys Fluent study of airbrake drag and canard–airbrake interaction.</p><span class="foot2">Read project →</span></div>
+    </a>
+    <a class="dcard rv" href="projects/price-internship.html">
+      <div class="img"><img src="images/price-vision-line.jpg" alt="Paint line camera view with detection boxes" style="object-position:50% 30%"></div>
+      <span class="pill">Industry · Automation</span>
+      <div class="body"><h3>Price Industries Internship</h3><p>Laser welding, AI vision, cart redesigns, a reverse-engineered saw linkage, and a cost analysis.</p><span class="foot2">Read project →</span></div>
+    </a>
+    <a class="dcard rv" href="projects/price-internship.html#hbar">
+      <div class="img"><img src="images/price-hbar-saw.jpg" alt="CAD of the H-bar saw cylinder linkage"></div>
+      <span class="pill">Reverse engineering</span>
+      <div class="body"><h3>H-Bar Saw Linkage</h3><p>Measured a legacy linkage, found the supplier CAD, changed it for a new product, and had it built.</p><span class="foot2">Read project →</span></div>
+    </a>
+    <div class="dcard rv">
+      <div class="img"><svg viewBox="0 0 560 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic of a hybrid rocket engine: oxidizer tank, valve, injector, solid fuel grain inside the combustion chamber, and nozzle" style="width:100%;height:100%;background:#0f1218">
+<defs><pattern id="hs" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#e8243c" stroke-opacity=".35" stroke-width="3"/></pattern></defs>
+<g font-family="JetBrains Mono, monospace" font-size="11" fill="#a9a49b">
+<rect x="22" y="78" width="128" height="74" rx="37" fill="#1d3a66" stroke="#5b8bd6" stroke-width="2"/>
+<text x="86" y="120" text-anchor="middle" fill="#cfe0ff">N₂O</text>
+<rect x="150" y="108" width="40" height="14" fill="#2a2f3a" stroke="#6b7280"/>
+<rect x="160" y="100" width="18" height="30" rx="3" fill="#3b4150" stroke="#9ca3af"/>
+<rect x="190" y="88" width="10" height="54" fill="#6b7280"/>
+<rect x="200" y="80" width="210" height="70" fill="#1a1e27" stroke="#f1eee8" stroke-width="2"/>
+<rect x="210" y="88" width="190" height="18" fill="url(#hs)" stroke="#e8243c"/>
+<rect x="210" y="124" width="190" height="18" fill="url(#hs)" stroke="#e8243c"/>
+<path d="M410 80 L436 104 L436 126 L410 150 Z" fill="#1a1e27" stroke="#f1eee8" stroke-width="2"/>
+<path d="M436 104 L520 72 L520 158 L436 126 Z" fill="#262b36" stroke="#f1eee8" stroke-width="2"/>
+<path d="M522 95 L552 105 M522 115 L556 115 M522 135 L552 125" stroke="#ff4a5f" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="86" y1="70" x2="86" y2="48"/><text x="86" y="40" text-anchor="middle">oxidizer tank</text>
+<line x1="169" y1="132" x2="169" y2="182" stroke="#6b7280"/><text x="169" y="196" text-anchor="middle">valve</text>
+<line x1="195" y1="80" x2="195" y2="48" stroke="#6b7280"/><text x="195" y="40" text-anchor="middle">injector</text>
+<line x1="305" y1="150" x2="305" y2="182" stroke="#6b7280"/><text x="305" y="196" text-anchor="middle" fill="#ff4a5f">solid fuel grain</text>
+<line x1="305" y1="80" x2="305" y2="48" stroke="#6b7280"/><text x="305" y="40" text-anchor="middle">combustion chamber</text>
+<line x1="478" y1="72" x2="478" y2="48" stroke="#6b7280"/><text x="478" y="40" text-anchor="middle">nozzle</text>
+</g></svg></div>
+      <span class="pill">Propulsion · In progress</span>
+      <div class="body"><h3>Bio-Inspired Hybrid Rocket Engine</h3><p>Team of 5. I'm building an instrumented static test stand with a load cell, linear bearing, and thrust, pressure and temperature sensing.</p><span class="foot2 soon">Write-up coming soon</span></div>
+    </div>
+    <a class="dcard rv" href="projects/level-1-rocket.html">
+      <div class="img"><img src="images/l1-thumb.jpg" alt="Kieran at the launch pad with his Level 1 rocket"></div>
+      <span class="pill">Rocketry · Certification</span>
+      <div class="body"><h3>Level 1 High-Power Rocket</h3><p>OpenRocket trade study, built from cardboard and plywood, flown on an H169 to 2,100 ft, and recovered undamaged for NAR Level 1.</p><span class="foot2">Read project →</span></div>
+    </a>
+    <a class="dcard rv" href="projects/rc-plane.html">
+      <div class="img"><img src="images/rc-fuselage.jpg" alt="Foam RC airplane fuselage with a brushless motor and orange propeller on a workbench"></div>
+      <span class="pill">Aircraft · 1st place</span>
+      <div class="body"><h3>RC Airplane</h3><p>1st place in our cohort's competition for flight time. Team of 4: I sized the wing and tail for stability and set up the aileron servos and linkages.</p><span class="foot2">Read project →</span></div>
+    </a>
+  </div>
+</div>
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <div class="label">Get in touch</div>
+    <h2 style="margin-top:14px">Looking for <span>aerospace</span> and mechanical engineering internships.</h2>
+    <div class="actions">
+      <a class="btn primary" href="mailto:kierannyaga23@gmail.com">kierannyaga23@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/kierannyaga/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="resume.pdf" target="_blank">Resume (PDF) ↓</a>
+    </div>
+    <div class="bottom">
+      <span>© 2026 Kieran Nyaga · Marietta, GA</span>
+      <span><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="https://www.linkedin.com/in/kierannyaga/" target="_blank" rel="noopener">LinkedIn</a></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/main.js"></script>
+</body>
+</html>

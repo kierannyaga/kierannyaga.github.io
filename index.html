@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kieran Nyaga — Mechanical & Aerospace Engineering</title>
+<meta name="claude:search" content="A dark-themed personal engineering portfolio website for a mechanical and aerospace engineering student. Visitors browse a hero introduction, current focus cards, numbered selected projects, experience, skills and contact links, with separate project pages for rocket airbrakes, rocket CFD research and an internship. Bold grotesque type with orange accents, similar to a GitHub Pages developer or engineer portfolio.">
+<meta name="description" content="Kieran Nyaga is a mechanical engineering student at the University of Georgia working on rocket airbrakes, full-vehicle CFD and manufacturing automation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{if(localStorage.getItem("mode")==="light")document.documentElement.dataset.mode="light"}catch(e){}</script>
+</head>
+<body>
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i></i>KIERAN NYAGA</a>
+    <ul>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="resume.pdf">Resume</a></li>
+    </ul>
+    <button class="menu-btn" aria-label="Menu">MENU</button>
+    <button class="mode-btn" type="button" aria-label="Switch to light mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg><span>Light</span></button>
+    <a class="cta" href="mailto:kierannyaga23@gmail.com">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="about">
+  <div class="wrap hero-grid">
+    <div class="rv">
+      <span class="status"><i></i>Open to Summer 2027 internships</span>
+      <h1>Kieran<br>Nyaga<span>.</span></h1>
+      <p class="lede">Mechanical engineering student at the University of Georgia, earning a certificate in aerospace engineering. I design rocket hardware, run CFD on full-vehicle aerodynamics, and have shipped automation on a production floor.</p>
+      <ul class="roles">
+        <li>Airbrakes Team · UGA Rocketry (IREC)</li>
+        <li>Undergraduate Researcher · CFD DAWGS (CURO)</li>
+        <li>Automation Engineer Intern · Price Industries</li>
+      </ul>
+      <div class="actions">
+        <a class="btn primary" href="projects.html">View projects →</a>
+        <a class="btn" href="#contact">Work with me</a>
+      </div>
+    </div>
+    <div class="hero-card photo rv">
+      <img src="images/headshot.jpg" alt="Portrait of Kieran Nyaga">
+      <div class="cap"><b>Kieran Nyaga</b><span>Mechanical Eng · UGA '27</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track"><span>Rocket aerodynamics</span><span>Ansys Fluent</span><span>SolidWorks</span><span>Airbrake systems</span><span>CFD</span><span>FEA</span><span>Python</span><span>Manufacturing automation</span><span>MATLAB</span><span>Onshape</span><span>Test stands</span><span>NAR Level 1</span><span>Rocket aerodynamics</span><span>Ansys Fluent</span><span>SolidWorks</span><span>Airbrake systems</span><span>CFD</span><span>FEA</span><span>Python</span><span>Manufacturing automation</span><span>MATLAB</span><span>Onshape</span><span>Test stands</span><span>NAR Level 1</span></div></div>
+
+<section class="block">
+  <div class="wrap">
+    <div class="sec-head rv"><div><div class="label">01 · Now</div><h2>What keeps me busy</h2></div></div>
+    <div class="busy">
+      <a class="rv" href="projects/airbrakes.html">
+        <div class="ico round"><img src="images/logo-irec.png" alt="IREC 2026 logo"></div>
+        <div class="label muted">Propulsion · UGA Rocketry</div>
+        <h3>IREC Airbrakes Team</h3>
+        <p>Designing the airbrakes that bring Church's predicted apogee down from 7,000 ft to the 5,000 ft target. I built a linkage optimizer and cut the assembly's mass by 25%.</p>
+        <span class="go">See the airbrakes →</span>
+      </a>
+      <a class="rv" href="projects/cfd-church.html">
+        <div class="ico"><img src="images/logo-uga-rocketry.png" alt="UGA Rocketry logo"></div>
+        <div class="label muted">Research · CFD DAWGS</div>
+        <h3>Full-Vehicle Rocket CFD</h3>
+        <p>Simulating how Church's canards and airbrakes interact in Ansys Fluent on UGA's Sapelo2 cluster. Presenting at the CURO Symposium in April 2027.</p>
+        <span class="go">See the research →</span>
+      </a>
+      <a class="rv" href="projects/price-internship.html">
+        <div class="ico wide"><img src="images/logo-price.png" alt="Price Industries logo"></div>
+        <div class="label muted">Industry · Price Industries</div>
+        <h3>Automation Engineering</h3>
+        <p>Laser welding, AI vision and equipment projects on a production floor that makes HVAC air-distribution products. Summer 2026.</p>
+        <span class="go">See the internship →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block" style="padding-top:0">
+  <div class="wrap">
+    <div class="stats rv">
+      <div><b>−70%</b><span>scrap after laser welding</span></div>
+      <div><b>0.50 → 1.20</b><span>Cd with airbrakes deployed</span></div>
+      <div><b>−25%</b><span>airbrake assembly mass</span></div>
+      <div><b>$480K</b><span>annual savings identified</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="projects" style="padding-top:24px">
+  <div class="wrap">
+    <div class="sec-head rv"><div><div class="label">02 · Work</div><h2>Selected projects</h2></div><a class="more" href="projects.html">All projects →</a></div>
+    <div class="plist">
+      <a class="prow rv" href="projects/airbrakes.html">
+        <span class="num">01</span>
+        <div><div class="meta">2026 – Present · IREC · 5K Liquid SRAD</div><h3>Airbrake System</h3>
+          <p>A redesigned airbrake assembly and a Python linkage optimizer, checked with CFD and FEA, to hit the 5,000 ft apogee target.</p>
+          <div class="tags"><span class="tag hot">−30% peak torque</span><span class="tag">SolidWorks</span><span class="tag">Python</span><span class="tag">FEA</span></div></div>
+        <div class="thumb contain"><img src="images/airbrake-assembly.png" alt="" loading="lazy"></div>
+      </a>
+      <a class="prow rv" href="projects/cfd-church.html">
+        <span class="num">02</span>
+        <div><div class="meta">2026 – Present · CFD DAWGS · CURO</div><h3>CFD Analysis of Church, UGA's 2027 IREC Rocket</h3>
+          <p>A full-vehicle Ansys Fluent study of how much drag the airbrakes add, and how they interact with the canards upstream.</p>
+          <div class="tags"><span class="tag hot">Cd 0.50 → 1.20</span><span class="tag">Ansys Fluent</span><span class="tag">HPC</span></div></div>
+        <div class="thumb"><img src="images/cfd-pressure-80-thumb.jpg" alt="" loading="lazy"></div>
+      </a>
+      <a class="prow rv" href="projects/price-internship.html">
+        <span class="num">03</span>
+        <div><div class="meta">Summer 2026 · Price Industries</div><h3>Automation Engineering Internship</h3>
+          <p>Laser welding, a paint-line vision system, cart redesigns, a reverse-engineered saw linkage, and a cost analysis.</p>
+          <div class="tags"><span class="tag hot">−70% scrap</span><span class="tag">AI vision</span><span class="tag">Laser welding</span></div></div>
+        <div class="thumb"><img src="images/price-infeed-cart.jpg" alt="" loading="lazy"></div>
+      </a>
+      <div class="prow rv">
+        <span class="num">04</span>
+        <div><div class="meta">2026 – Present · Team of 5</div><h3>Bio-Inspired Hybrid Rocket Engine</h3>
+          <p>Applying biological propulsion principles to combustion chamber and nozzle design. I'm building an instrumented static test stand with thrust, pressure and temperature sensing.</p>
+          <div class="tags"><span class="tag">Test stand</span><span class="tag">Instrumentation</span></div></div>
+        <div class="thumb"><svg viewBox="0 0 560 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematic of a hybrid rocket engine: oxidizer tank, valve, injector, solid fuel grain inside the combustion chamber, and nozzle" style="width:100%;height:100%;background:#0f1218">
+<defs><pattern id="hs" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#e8243c" stroke-opacity=".35" stroke-width="3"/></pattern></defs>
+<g font-family="JetBrains Mono, monospace" font-size="11" fill="#a9a49b">
+<rect x="22" y="78" width="128" height="74" rx="37" fill="#1d3a66" stroke="#5b8bd6" stroke-width="2"/>
+<text x="86" y="120" text-anchor="middle" fill="#cfe0ff">N₂O</text>
+<rect x="150" y="108" width="40" height="14" fill="#2a2f3a" stroke="#6b7280"/>
+<rect x="160" y="100" width="18" height="30" rx="3" fill="#3b4150" stroke="#9ca3af"/>
+<rect x="190" y="88" width="10" height="54" fill="#6b7280"/>
+<rect x="200" y="80" width="210" height="70" fill="#1a1e27" stroke="#f1eee8" stroke-width="2"/>
+<rect x="210" y="88" width="190" height="18" fill="url(#hs)" stroke="#e8243c"/>
+<rect x="210" y="124" width="190" height="18" fill="url(#hs)" stroke="#e8243c"/>
+<path d="M410 80 L436 104 L436 126 L410 150 Z" fill="#1a1e27" stroke="#f1eee8" stroke-width="2"/>
+<path d="M436 104 L520 72 L520 158 L436 126 Z" fill="#262b36" stroke="#f1eee8" stroke-width="2"/>
+<path d="M522 95 L552 105 M522 115 L556 115 M522 135 L552 125" stroke="#ff4a5f" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="86" y1="70" x2="86" y2="48"/><text x="86" y="40" text-anchor="middle">oxidizer tank</text>
+<line x1="169" y1="132" x2="169" y2="182" stroke="#6b7280"/><text x="169" y="196" text-anchor="middle">valve</text>
+<line x1="195" y1="80" x2="195" y2="48" stroke="#6b7280"/><text x="195" y="40" text-anchor="middle">injector</text>
+<line x1="305" y1="150" x2="305" y2="182" stroke="#6b7280"/><text x="305" y="196" text-anchor="middle" fill="#ff4a5f">solid fuel grain</text>
+<line x1="305" y1="80" x2="305" y2="48" stroke="#6b7280"/><text x="305" y="40" text-anchor="middle">combustion chamber</text>
+<line x1="478" y1="72" x2="478" y2="48" stroke="#6b7280"/><text x="478" y="40" text-anchor="middle">nozzle</text>
+</g></svg></div>
+      </div>
+      <a class="prow rv" href="projects/level-1-rocket.html">
+        <span class="num">05</span>
+        <div><div class="meta">Spring 2026 · NAR Level 1</div><h3>Level 1 High-Power Rocket</h3>
+          <p>OpenRocket trade study for a 13% stability margin. Built from cardboard and plywood, flown on an H169 to 2,100 ft, and recovered undamaged.</p>
+          <div class="tags"><span class="tag hot">2,100 ft</span><span class="tag">OpenRocket</span><span class="tag">Fabrication</span></div></div>
+        <div class="thumb"><img src="images/l1-thumb.jpg" alt="" loading="lazy"></div>
+      </a>
+      <a class="prow rv" href="projects/rc-plane.html">
+        <span class="num">06</span>
+        <div><div class="meta">Aug – Dec 2025 · Team of 4</div><h3>RC Airplane</h3>
+          <p>We designed, built and flew a radio-controlled airplane that took 1st place in our cohort's competition for longest flight time. I sized the wing and tail surfaces for weight and stability, and integrated the aileron servos and control linkages.</p>
+          <div class="tags"><span class="tag hot">1st place · flight time</span><span class="tag">Stability sizing</span><span class="tag">Servos &amp; linkages</span></div></div>
+        <div class="thumb"><img src="images/rc-fuselage.jpg" alt="" loading="lazy"></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="experience" style="padding-top:24px">
+  <div class="wrap">
+    <div class="sec-head rv"><div><div class="label">03 · Experience</div><h2>Where I've worked</h2></div></div>
+    <div class="xp">
+      <div class="xrow rv">
+        <div><div class="when">Oct 2026 – Present</div><div class="org">CFD DAWGS · UGA</div></div>
+        <div><h3>Undergraduate Researcher (CURO)</h3>
+          <ul>
+            <li>Running high-fidelity Ansys Fluent simulations of full-vehicle rocket aerodynamics on UGA's Sapelo2 HPC cluster, mentored by Dr. Eliza Banu.</li>
+            <li>The first study found the airbrakes raise Cd from <b>0.50 to 1.20</b>. The mesh study varied by at most 1.04%, and the result came within 9.5% of a hand calculation.</li>
+          </ul>
+          <a class="link" href="projects/cfd-church.html">Read the project →</a></div>
+      </div>
+      <div class="xrow rv">
+        <div><div class="when">May – Aug 2026</div><div class="org">Price Industries · Suwanee, GA</div></div>
+        <div><h3>Automation Engineer Intern</h3>
+          <ul>
+            <li>Led laser welding on the highest-volume product, <b>cutting scrap 70%</b>, and evaluated it for 2 more top sellers (36% of unit sales).</li>
+            <li>Trained an AI vision model to classify 8 parts on the paint line in real time, <b>reducing manual sorting 43%</b>.</li>
+            <li>Fixed-cone vs. removable-cone cost analysis identified <b>$480K in potential annual savings</b>.</li>
+            <li>Redesigned 12 part-transport carts with technicians, <b>reducing cart downtime 28%</b>.</li>
+          </ul>
+          <a class="link" href="projects/price-internship.html">Read the project →</a></div>
+      </div>
+      <div class="xrow rv">
+        <div><div class="when">Jun 2026 – Present</div><div class="org">UGA Rocketry · IREC</div></div>
+        <div><h3>Airbrakes Team</h3>
+          <ul>
+            <li>Designing an airbrake system for the 5K Liquid SRAD category and coordinating its mechanical and electrical interfaces with 4 other subteams.</li>
+          </ul>
+          <a class="link" href="projects/airbrakes.html">Read the project →</a></div>
+      </div>
+      <div class="xrow rv">
+        <div><div class="when">Jan 2025 – Present</div><div class="org">UGA HEROES</div></div>
+        <div><h3>Events Committee Board</h3>
+          <ul><li>Helped run 9 major fundraising events that raised <b>over $30,000</b> for children affected by HIV/AIDS in Georgia.</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" style="padding-top:24px">
+  <div class="wrap">
+    <div class="sec-head rv"><div><div class="label">04 · Documentation</div><h2>Education &amp; skills</h2></div></div>
+    <div class="docs">
+      <div class="panel rv">
+        <div class="label muted">Education</div>
+        <h3>University of Georgia</h3>
+        <p>B.S. Mechanical Engineering, Certificate in Aerospace Engineering · Morehead Honors College · Expected Dec 2027</p>
+        <div class="big" style="margin-top:16px">3.73<small> / 4.00</small></div>
+      </div>
+      <div class="panel rv">
+        <div class="label muted">Tools</div>
+        <h3>Technical skills</h3>
+        <div class="tags">
+          <span class="tag hot">SolidWorks</span><span class="tag hot">Ansys Fluent</span><span class="tag">Ansys Mechanical</span><span class="tag">Onshape</span><span class="tag">Inventor</span><span class="tag">AutoCAD</span><span class="tag hot">Python</span><span class="tag">MATLAB</span><span class="tag">Simulink</span><span class="tag">OpenRocket</span><span class="tag">3D Printing</span><span class="tag">Microsoft Office</span>
+        </div>
+      </div>
+      <div class="panel rv">
+        <div class="label muted">Memberships</div>
+        <h3>AIAA · NSBE · ASME</h3>
+        <p>NAR Level 1 high-power rocketry certification.</p>
+        <a class="btn primary" href="resume.pdf" target="_blank" style="margin-top:20px">Download resume ↓</a>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <div class="label">Get in touch</div>
+    <h2 style="margin-top:14px">Looking for <span>aerospace</span> and mechanical engineering internships.</h2>
+    <div class="actions">
+      <a class="btn primary" href="mailto:kierannyaga23@gmail.com">kierannyaga23@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/kierannyaga/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="resume.pdf" target="_blank">Resume (PDF) ↓</a>
+    </div>
+    <div class="bottom">
+      <span>© 2026 Kieran Nyaga · Marietta, GA</span>
+      <span><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="https://www.linkedin.com/in/kierannyaga/" target="_blank" rel="noopener">LinkedIn</a></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/main.js"></script>
+</body>
+</html>
