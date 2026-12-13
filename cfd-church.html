@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CFD Analysis of Church — Kieran Nyaga</title>
+<meta name="description" content="Full-vehicle CFD of UGA Rocketry's 2027 IREC rocket, Church: airbrake drag and canard–airbrake interaction.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem("mode")==="light")document.documentElement.dataset.mode="light"}catch(e){}</script>
+</head>
+<body>
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i></i>KIERAN NYAGA</a>
+    <ul>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="projects.html" class="on">Projects</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="Kieran_Nyaga_Resume.pdf">Resume</a></li>
+    </ul>
+    <button class="menu-btn" aria-label="Menu">MENU</button>
+    <button class="mode-btn" type="button" aria-label="Switch to light mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg><span>Light</span></button>
+    <a class="cta" href="mailto:kierannyaga23@gmail.com">Contact</a>
+  </div>
+</nav>
+
+<header class="proj-hero">
+  <div class="wrap">
+    <a class="crumb" href="projects.html">← All projects</a>
+    <div class="label" style="margin-top:28px">CFD DAWGS Research Group · CURO · Oct 2026 – Present</div>
+    <h1>CFD Analysis of Church, UGA's 2027 IREC Rocket</h1>
+    <p class="lede">How much drag do Church's airbrakes add, and do they change the flow over the canards ahead of them? A full-vehicle Ansys Fluent study.</p>
+    <div class="facts"><div><div class="k">Mentor</div><div class="v">Dr. Eliza Banu</div></div><div><div class="k">Solver</div><div class="v">Ansys Fluent · SST k-ω</div></div><div><div class="k">Compute</div><div class="v">Sapelo2 HPC</div></div><div><div class="k">Presenting</div><div class="v">CURO Symposium · Apr 2027</div></div></div>
+  </div>
+</header>
+<main class="wrap">
+
+  <div class="metric-row rv">
+    <div><b>0.50 → 1.20</b><span>drag coefficient, 0° → 80°</span></div>
+    <div><b>61%</b><span>of drag from airbrakes at 80°</span></div>
+    <div><b>1.04%</b><span>max Cd change across meshes</span></div>
+    <div><b>9.5%</b><span>CFD vs. hand calculation</span></div>
+  </div>
+
+  <figure class="fig rv"><div class="frame"><img src="church-cad.jpg" alt="Side-view CAD cutaway of Church, UGA's 2027 IREC rocket"></div>
+    <figcaption><b>Church</b>Current CAD of UGA's 2027 IREC rocket. The configurations were built in Onshape, and only the airbrake angle changed between them.</figcaption></figure>
+
+  <div class="prose">
+    <h2><span class="label">Why it matters</span>Two control systems, one flow field</h2>
+    <p>Church is the first UGA Rocketry vehicle with both canards, for roll control, and airbrakes, for apogee control. The canards sit just upstream of the airbrakes, so each can change the flow the other sees. Other teams have simulated the two systems separately. I simulated the full vehicle with both installed, at its maximum-velocity condition: <strong>216 m/s (Mach 0.638) at about 305 m</strong>. I swept the airbrakes from 0° to 40° to 80° and held the canards at their maximum 7°.</p>
+
+    <h2><span class="label">Results</span>Explore the flow</h2>
+    <p>Pick a deployment angle and switch between static pressure and velocity. All cases use the same color scale, so they can be compared directly.</p>
+  </div>
+
+  <div class="viewer rv" data-cfd="">
+    <div class="vbar">
+      <button data-a="0" aria-pressed="true">Airbrakes 0°</button>
+      <button data-a="40" aria-pressed="false">40°</button>
+      <button data-a="80" aria-pressed="false">80°</button>
+      <span class="sep"><button data-f="pressure" aria-pressed="true">Pressure</button><button data-f="velocity" aria-pressed="false">Velocity</button></span>
+    </div>
+    <div class="img"><img src="cfd-pressure-0.jpg" alt="Static pressure contour with airbrakes at 0°"></div>
+    <div class="vstats">
+      <div><b data-k="net">84.4 N</b><span>net drag (1/3 sector)</span></div>
+      <div><b data-k="ab">—</b><span>airbrake drag</span></div>
+      <div><b data-k="cd">0.50</b><span>drag coefficient</span></div>
+      <div><b data-k="share">—</b><span>share from airbrakes</span></div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <ul>
+      <li><strong>The airbrakes work.</strong> Cd rises from 0.50 to 0.92 at 40° and 1.20 at 80°. For the whole rocket, drag goes from about <strong>253 N to 607 N</strong>, almost all of it pressure drag on the flaps.</li>
+      <li><strong>Returns diminish.</strong> On the simulated third of the rocket, 0° to 40° adds 71 N, and 40° to 80° adds only 47 N. Part of the reason is the flap's frontal area, which follows sin θ. The rest is the airbrake wake, which slows the air over the aft body and fins and lowers their skin friction. For the controller, this means small deployment angles change drag the most.</li>
+      <li><strong>The airbrakes affect the canards.</strong> Canard drag drops from 3.2 N to 2.3 N at 80°, which suggests the high-pressure region in front of the flaps reaches the canards upstream. That could change roll authority, and it's the next thing to check.</li>
+    </ul>
+  </div>
+
+  <div class="table-wrap rv">
+    <table class="data">
+      <thead><tr><th>80° configuration</th><th>Pressure (N)</th><th>Viscous (N)</th><th>Total (N)</th><th>Cd</th></tr></thead>
+      <tbody>
+        <tr><td>Airbrake</td><td>124.4</td><td>0.0</td><td>124.5</td><td>0.737</td></tr>
+        <tr><td>Canard</td><td>1.8</td><td>0.5</td><td>2.3</td><td>0.014</td></tr>
+        <tr><td>Fin</td><td>30.3</td><td>6.9</td><td>37.2</td><td>0.221</td></tr>
+        <tr><td>Rocket body</td><td>11.8</td><td>26.7</td><td>38.4</td><td>0.228</td></tr>
+        <tr class="total"><td>Net</td><td>168.3</td><td>34.2</td><td>202.5</td><td>1.200</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="prose">
+    <h2><span class="label">Method</span>Setup</h2>
+    <ul>
+      <li>A 120° rotationally periodic sector. I used periodic boundaries instead of symmetry because the deflected canards aren't mirror-symmetric.</li>
+      <li>Steady, compressible RANS with SST k-ω, the energy equation, ideal-gas density, Sutherland viscosity, and second-order discretization in Fluent 2025 R1.</li>
+      <li>A tetrahedral mesh with a body of influence, spheres of influence at the airbrakes, face sizing on the fins, canards and flaps, and inflation layers.</li>
+    </ul>
+  </div>
+
+  <figure class="fig rv"><div class="frame dark"><img src="cfd-mesh.jpg" alt="Tetrahedral mesh cross-section with refined regions around the deployed airbrakes"></div>
+    <figcaption><b>Mesh</b>Local refinement around the deployed airbrakes, where the narrow gaps and sharp edges made meshing difficult.</figcaption></figure>
+
+  <div class="prose">
+    <h2><span class="label">Verification &amp; validation</span>Can the numbers be trusted?</h2>
+    <ul>
+      <li><strong>Mesh study:</strong> I ran coarse, medium and fine meshes (0.78M, 1.44M and 2.77M elements). Cd changed by at most 1.04%, so I used the medium mesh for the other configurations.</li>
+      <li><strong>Convergence:</strong> residuals fell below 10⁻³, drag stabilized within about 100 iterations, and the mass flow imbalance was negligible.</li>
+      <li><strong>Hand calculation:</strong> treating the flap as a flat plate at 80° (Cd = 1.28) gives 137 N, and CFD gives 124 N, a 9.5% difference. The conservative 137 N is the design load for structural checks on the flaps.</li>
+      <li><strong>Previous rocket:</strong> the simulated flap load is within about 16% of the per-flap load last year's team found for Magnolia.</li>
+    </ul>
+
+    <h2><span class="label">Honest limits</span>What this doesn't tell us yet</h2>
+    <p>Average wall y+ is around 240, so near-wall detail and skin friction are approximate. The mesh study checked drag but not rolling moment. The sector model assumes zero angle of attack, no wind and no spin, and only one speed and one canard angle were run.</p>
+    <p><strong>Next:</strong> lower-Mach cases through the coast phase where the airbrakes actually operate, more deployment angles, angle-of-attack runs on a full 360° domain, a finer near-wall mesh, a mesh-independence check on canard rolling moment, and a comparison against the February 2027 test launch.</p>
+    <p style="margin-top:24px"><a class="btn primary" href="church-cfd-report.pdf" target="_blank">Read the full report (PDF)</a></p>
+  </div>
+
+  <div class="next-proj"><a href="airbrakes.html"><span class="label muted">← Previous</span><b>Airbrake System</b></a><a href="price-internship.html" style="text-align:right"><span class="label muted">Next →</span><b>Price Industries Internship</b></a></div>
+</main>
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <div class="label">Get in touch</div>
+    <h2 style="margin-top:14px">Looking for <span>aerospace</span> and mechanical engineering internships.</h2>
+    <div class="actions">
+      <a class="btn primary" href="mailto:kierannyaga23@gmail.com">kierannyaga23@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/kierannyaga/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="Kieran_Nyaga_Resume.pdf" target="_blank">Resume (PDF) ↓</a>
+    </div>
+    <div class="bottom">
+      <span>© 2026 Kieran Nyaga · Marietta, GA</span>
+      <span><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="https://www.linkedin.com/in/kierannyaga/" target="_blank" rel="noopener">LinkedIn</a></span>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

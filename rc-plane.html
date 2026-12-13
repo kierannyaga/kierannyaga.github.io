@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RC Airplane — Kieran Nyaga</title>
+<meta name="description" content="A radio-controlled airplane designed, built and flown by a team of four, with wing and tail sizing and aileron control integration by Kieran Nyaga.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem("mode")==="light")document.documentElement.dataset.mode="light"}catch(e){}</script>
+</head>
+<body>
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i></i>KIERAN NYAGA</a>
+    <ul>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="projects.html" class="on">Projects</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="Kieran_Nyaga_Resume.pdf">Resume</a></li>
+    </ul>
+    <button class="menu-btn" aria-label="Menu">MENU</button>
+    <button class="mode-btn" type="button" aria-label="Switch to light mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg><span>Light</span></button>
+    <a class="cta" href="mailto:kierannyaga23@gmail.com">Contact</a>
+  </div>
+</nav>
+
+<header class="proj-hero">
+  <div class="wrap">
+    <a class="crumb" href="projects.html">← All projects</a>
+    <div class="label" style="margin-top:28px">Team of 4 · Aug – Dec 2025</div>
+    <h1>RC Airplane</h1>
+    <p class="lede">Our team of 4 designed, built and flew a radio-controlled airplane, and it took 1st place in our cohort's competition for flight time. I sized the wing and tail surfaces and integrated the aileron controls.</p>
+    <div class="facts"><div><div class="k">Team</div><div class="v">4 people</div></div><div><div class="k">When</div><div class="v">Aug – Dec 2025</div></div><div><div class="k">My part</div><div class="v">Wing &amp; tail sizing · ailerons</div></div><div><div class="k">Result</div><div class="v">1st place · flight time</div></div></div>
+  </div>
+</header>
+<main class="wrap">
+
+  <div class="metric-row rv" style="grid-template-columns:repeat(3,1fr)">
+    <div><b>1st</b><span>place in cohort competition</span></div>
+    <div><b>Flight time</b><span>the judging criterion</span></div>
+    <div><b>4</b><span>person team</span></div>
+  </div>
+
+  <div class="fig-row rv">
+    <figure class="fig"><div class="frame dark"><img src="rc-fuselage.jpg" alt="Pink foam fuselage with a brushless motor and orange propeller at the nose, wing-mount dowels, and servo wiring" style="object-fit:cover"></div><figcaption><b>Fuselage</b>Foam fuselage with the brushless motor at the nose, and dowels for mounting the wing.</figcaption></figure>
+    <figure class="fig"><div class="frame dark"><img src="rc-tail.jpg" alt="Tail section with a white foam-board horizontal stabilizer and a vertical fin" style="object-fit:cover"></div><figcaption><b>Tail</b>Horizontal stabilizer and vertical fin, sized for stability.</figcaption></figure>
+  </div>
+
+  <div class="prose">
+    <h2><span class="label">Design</span>Sizing for weight and stability</h2>
+    <p>Our team of 4 took the airplane from an empty sheet to a flight. My part of the design was <strong>sizing the wing and tail surfaces</strong>. The wing had to carry the airplane's weight, and the tail had to be large enough, and far enough back, to keep it stable in pitch and yaw.</p>
+
+    <h2><span class="label">Controls</span>Servos and linkages</h2>
+    <p>I <strong>integrated the servos and control linkages for the ailerons</strong>. That meant mounting the servos, running the pushrods to the control surfaces, and setting them up so the surfaces moved cleanly and evenly in both directions.</p>
+
+    <h2><span class="label">Power</span>Batteries</h2>
+    <p>A brushless motor and propeller provide thrust, powered by LiPo battery packs. We charged the packs on a balance charger with a parallel board.</p>
+  </div>
+
+  <figure class="fig rv tall"><div class="frame dark"><img src="rc-batteries.jpg" alt="Several LiPo battery packs connected to a parallel charging board and a balance charger"></div><figcaption><b>Power</b>Charging the LiPo packs before flying.</figcaption></figure>
+
+  <div class="prose">
+    <h2><span class="label">Flight</span>1st place for flight time</h2>
+    <p>The competition was judged on flight time, so every design choice came back to endurance: a wing sized to carry the weight efficiently, a tail that kept the airplane stable without constant correction, and a light build. Our airplane stayed up the longest and <strong>took 1st place in our cohort</strong>.</p>
+  </div>
+  <figure class="fig rv tall"><div class="frame dark"><video src="rc-flight.mp4" poster="rc-flight-poster.jpg" controls muted playsinline preload="metadata" style="display:block;width:100%"></video></div><figcaption><b>Video</b>Flight test footage.</figcaption></figure>
+
+  <div class="next-proj"><a href="level-1-rocket.html"><span class="label muted">← Previous</span><b>Level 1 High-Power Rocket</b></a><a href="airbrakes.html" style="text-align:right"><span class="label muted">Next →</span><b>Airbrake System</b></a></div>
+</main>
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <div class="label">Get in touch</div>
+    <h2 style="margin-top:14px">Looking for <span>aerospace</span> and mechanical engineering internships.</h2>
+    <div class="actions">
+      <a class="btn primary" href="mailto:kierannyaga23@gmail.com">kierannyaga23@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/kierannyaga/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="Kieran_Nyaga_Resume.pdf" target="_blank">Resume (PDF) ↓</a>
+    </div>
+    <div class="bottom">
+      <span>© 2026 Kieran Nyaga · Marietta, GA</span>
+      <span><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="https://www.linkedin.com/in/kierannyaga/" target="_blank" rel="noopener">LinkedIn</a></span>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

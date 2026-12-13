@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Airbrake System — Kieran Nyaga</title>
+<meta name="description" content="Airbrake system design and linkage optimization for UGA Rocketry's IREC rocket.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem("mode")==="light")document.documentElement.dataset.mode="light"}catch(e){}</script>
+</head>
+<body>
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i></i>KIERAN NYAGA</a>
+    <ul>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="projects.html" class="on">Projects</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="Kieran_Nyaga_Resume.pdf">Resume</a></li>
+    </ul>
+    <button class="menu-btn" aria-label="Menu">MENU</button>
+    <button class="mode-btn" type="button" aria-label="Switch to light mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg><span>Light</span></button>
+    <a class="cta" href="mailto:kierannyaga23@gmail.com">Contact</a>
+  </div>
+</nav>
+
+<header class="proj-hero">
+  <div class="wrap">
+    <a class="crumb" href="projects.html">← All projects</a>
+    <div class="label" style="margin-top:28px">IREC · 5K Liquid SRAD · Jun 2026 – Present</div>
+    <h1>Airbrake System</h1>
+    <p class="lede">Church was predicted to reach 7,000 ft, and the competition target is 5,000 ft. I'm designing the airbrakes that close that gap.</p>
+    <div class="facts"><div><div class="k">Role</div><div class="v">Airbrakes Team</div></div><div><div class="k">Team</div><div class="v">UGA Rocketry</div></div><div><div class="k">Tools</div><div class="v">SolidWorks · Python · Fluent</div></div><div><div class="k">Status</div><div class="v">In progress</div></div></div>
+  </div>
+</header>
+<main class="wrap">
+
+  <div class="metric-row rv">
+    <div><b>−30%</b><span>peak actuation torque</span></div>
+    <div><b>−25%</b><span>mass, 2.75 → 2.05 kg</span></div>
+    <div><b>−20%</b><span>part count</span></div>
+    <div><b>3.5</b><span>factor of safety, up from 2.5</span></div>
+  </div>
+
+  <figure class="fig rv"><div class="frame"><img src="airbrake-assembly.png" alt="CAD render of the airbrake assembly: two bulkhead plates on threaded rods, a central lead screw and gear drive, and curved red flaps on hockey-stick arms"></div>
+    <figcaption><b>Assembly</b>The full airbrake assembly. A lead screw drives the slider, and the hockey-stick flap arms push the red flaps out through the airframe.</figcaption></figure>
+
+  <div class="prose">
+    <h2><span class="label">The problem</span>Too much rocket for the target</h2>
+    <p>IREC scores teams on how close they come to their target apogee. Church's motor would carry it about 2,000 ft past the 5,000 ft target, so the airbrakes have to bleed off that energy during coast without overloading the motor that drives them or the structure that holds them.</p>
+
+    <h2><span class="label">What I did</span>Redesign and optimize</h2>
+    <ul>
+      <li><strong>Redesigned the assembly.</strong> Mass dropped from 2.75 kg to 2.05 kg and part count by 20%, which removed potential failure points. The factor of safety went up from 2.5 to 3.5.</li>
+      <li><strong>Built a Python linkage optimizer.</strong> It sweeps the hockey-stick flap arm geometry within the packaging limits and cut peak actuation torque by 30%, which lowers the motor's current draw.</li>
+      <li><strong>Checked the design with CFD and FEA.</strong> CFD gives flap drag from 0° to 80° deployment, and FEA checks the structure at peak aerodynamic load.</li>
+      <li><strong>Integrated it with the vehicle.</strong> I coordinate with 4 other subteams on the airbrakes' mechanical and electrical interfaces.</li>
+    </ul>
+  </div>
+
+  <figure class="fig rv"><div class="frame dark"><img src="linkage-optimizer.png" alt="Screenshot of the Airbrake Linkage Optimizer app showing the hockey-stick flap arm linkage with labeled joints and a dimensions table"></div>
+    <figcaption><b>Linkage optimizer</b>The interactive optimizer I wrote. Drag the slider datum (A) through its stroke to watch the flap arm deploy, then run the optimization to get the CAD driving dimensions.</figcaption></figure>
+
+  <div class="prose">
+    <h2><span class="label">Connected work</span>How much drag do the flaps make?</h2>
+    <p>My CFD research measures the airbrakes on the full vehicle. At 80° each flap carries about 124 N in the simulation, and the conservative hand calculation gives 137 N, which is the load used for structural checks. <a href="cfd-church.html" style="color:var(--accent)">See the CFD study →</a></p>
+  </div>
+
+  <div class="next-proj"><span></span><a href="cfd-church.html" style="text-align:right"><span class="label muted">Next →</span><b>CFD Analysis of Church</b></a></div>
+</main>
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <div class="label">Get in touch</div>
+    <h2 style="margin-top:14px">Looking for <span>aerospace</span> and mechanical engineering internships.</h2>
+    <div class="actions">
+      <a class="btn primary" href="mailto:kierannyaga23@gmail.com">kierannyaga23@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/kierannyaga/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="Kieran_Nyaga_Resume.pdf" target="_blank">Resume (PDF) ↓</a>
+    </div>
+    <div class="bottom">
+      <span>© 2026 Kieran Nyaga · Marietta, GA</span>
+      <span><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="https://www.linkedin.com/in/kierannyaga/" target="_blank" rel="noopener">LinkedIn</a></span>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
